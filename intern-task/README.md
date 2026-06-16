@@ -1,16 +1,17 @@
-# Intern Task - Community Engagement Platform
+# Community Engagement Platform - Frontend Website
 
-A modern, responsive web application designed to showcase and manage community engagement campaigns, fundraising initiatives, and organizational information. Built with cutting-edge web technologies to provide an intuitive user experience.
+A modern, responsive frontend website designed to showcase community engagement campaigns, fundraising initiatives, and organizational information. Built with cutting-edge web technologies to provide an intuitive and beautiful user experience.
 
 ## 🎯 Overview
 
-This project is a community-focused website platform that enables organizations to:
+This is a community-focused frontend website that showcases:
 
-- Showcase active fundraising campaigns with real-time progress tracking
-- Highlight organizational focus areas and impact statistics
-- Share success stories through testimonials and timelines
-- Facilitate user engagement and participation
-- Build trust through transparent information and trust indicators
+- Active fundraising campaigns with progress tracking
+- Organizational focus areas and impact statistics
+- Success stories through testimonials and timelines
+- Call-to-action sections for user engagement
+- Trust indicators and organizational credibility
+- Beautiful, responsive design for all devices
 
 ## ✨ Features
 
@@ -230,11 +231,13 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👤 Author
 
-Created as an internship assignment project.
+Community Engagement Platform - Frontend Website
 
 ## 🙏 Acknowledgments
 
 - Next.js team for the amazing framework
 - Vercel for the deployment platform
-- shadcn/ui for the beautiful component library
+- Tailwind CSS for the utility-first styling
+- shadcn/ui and Base UI for the beautiful component libraries
+- Framer Motion for smooth animations
 - All contributors and supporters
