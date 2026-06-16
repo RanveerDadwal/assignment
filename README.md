@@ -1,4 +1,4 @@
-# Community Engagement Platform - Frontend Website
+# NayePankh internship task- Frontend Website
 
 A modern, responsive frontend website designed to showcase community engagement campaigns, fundraising initiatives, and organizational information. Built with cutting-edge web technologies to provide an intuitive and beautiful user experience.
 
